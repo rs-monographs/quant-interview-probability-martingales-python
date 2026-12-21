@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these verified Python labs or derivations in research, teaching, or desk tooling, please cite this repository."
+type: software
+title: "Quant Interview Mathematics: Probability, Markov Chains & Martingales — Verified Python Companion Laboratories"
+authors:
+  - name: "RS Monographs Editorial Desk"
+    website: "https://rsmonographs.com"
+repository-code: "https://github.com/rs-monographs/quant-interview-probability-martingales-python"
+url: "https://rsmonographs.com"
+abstract: "Verified Python & Monte Carlo labs for quant interview math: martingale waiting times, absorbing Markov chains, optional stopping, and Bayes."
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-20"
+keywords:
+  - "quant-interview"
+  - "probability"
+  - "martingales"
+  - "markov-chains"
+  - "stochastic-processes"
+  - "combinatorics"
+  - "monte-carlo"
+  - "quantitative-finance"
+  - "interview-prep"
+  - "mathematics"
+  - "python"
+  - "numpy"
